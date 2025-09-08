@@ -1,0 +1,1 @@
+nombres: angel, apellidos: garcia, edad: 18, estatura: 176, telefono: 9672870567, genero: Hombre
